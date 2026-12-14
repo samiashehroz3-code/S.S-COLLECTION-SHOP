@@ -1,0 +1,89 @@
+body {
+  background: #fff0f5;
+  text-align: center;
+  font-family: Arial;
+  margin: 0;
+}
+.menu {
+  background: #c2185b;
+  padding: 15px;
+}
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin: 15px;
+  font-weight: bold;
+}
+h1 {
+  color: #b8860b;
+  font-size: 42px;
+}
+.hero {
+  background: #ffd1dc;
+  padding: 40px;
+  margin: 20px;
+  border-radius: 20px;
+}
+.box, .product {
+  background: white;
+  border: 2px solid gold;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 15px;
+  display: inline-block;
+  width: 250px;
+  vertical-align: top;
+}
+img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+button {
+  background: #c2185b;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.white-btn {
+  background: white;
+  color: #c2185b;
+}
+.about {
+  background: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 15px;
+}
+.footer {
+  color: #c2185b;
+  font-weight: bold;
+  padding: 20px;
+}
+.order-box {
+  background: white;
+  border: 2px solid gold;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 15px;
+}
+.order-box input, .order-box select {
+  padding: 10px;
+  width: 80%;
+  border-radius: 10px;
+  border: 1px solid pink;
+}
+img {
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .box, .product {
+    width: 90%;
+  }
+  h1 {
+    font-size: 30px;
+  }
+}

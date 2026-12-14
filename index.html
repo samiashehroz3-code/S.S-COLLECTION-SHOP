@@ -1,0 +1,143 @@
+<p style="background:gold; padding:10px;">FREE Delivery on Orders Above Rs 1000 🎉</p>
+<div class="menu">
+
+    <input type="text" placeholder="Search products...">
+  <a href="#">Home</a>
+  <a href="#">Shop</a>
+  <a href="#">About</a>
+  <a href="#">Contact</a>
+</div>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>S.S COLLECTION</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<img src="logo.png" width="80" style="border-radius:50%">
+
+<h1>S.S COLLECTION</h1>
+<p>Beauty Products | Mobile Accessories | Jewelry</p>
+
+<div class="hero">
+  <h2>Elegance in Beauty, Tech & Jewellery</h2>
+  <p>Discover premium beauty products, trendy mobile accessories & timeless jewellery</p>
+  <button>Shop Now</button>
+  <button class="white-btn">Explore Collection</button>
+</div>
+
+<h2>Shop by Category</h2>
+
+<div class="box">
+  <h3>💄 Beauty Products</h3>
+  <p>Lipstick, Makeup & Skincare</p>
+  <button>Shop Beauty</button>
+</div>
+
+<div class="box">
+  <h3>📱 Mobile Accessories</h3>
+  <p>Covers, Earbuds & More</p>
+  <button>Shop Accessories</button>
+</div>
+
+<div class="box">
+  <h3>💍 Jewelry</h3>
+  <p>Earrings, Necklace & Rings</p>
+  <button>Shop Jewelry</button>
+</div>
+
+<h2>Featured Products</h2>
+
+<div class="product">
+  <a href="lipstick.jpg" target="_blank">
+  <img src="lipstick.jpg">
+</a>
+  <h3>Pink Lipstick</h3>
+  <p>Rs 499</p>
+  <button>Order on WhatsApp</button>
+</div>
+
+<div class="product">
+  <a href="Pearl Earrnigs.jpg" target="_blank">
+  <img src="Pearl Earrnigs.jpg">
+</a>
+  <h3>Pearl Earrings</h3>
+  <p>Rs 899</p>
+  <button>Order on WhatsApp</button>
+</div>
+
+<div class="product">
+  <a href="cover.jpg" target="_blank">
+  <img src="cover.jpg">
+</a>
+  <h3>Floral Phone Cover</h3>
+  <p>Rs 599</p>
+  <button>Order on WhatsApp</button>
+</div>
+<div class="order-box">
+  <h2>Order Karne Ke Liye Form Bharen</h2>
+  
+  <p>Apna Naam:</p>
+  <input type="text" id="naam" placeholder="Apna naam likhen">
+
+  <p>Kon si Cheez Chahiye?</p>
+  <select id="product">
+    <option>Pink Lipstick - Rs 499</option>
+    <option>Pearl Earrings - Rs 899</option>
+    <option>Floral Phone Cover - Rs 599</option>
+  </select>
+
+  <p>Kitni Chahiye?</p>
+  <input type="number" id="kitni" value="1">
+
+  <p>Apna Address:</p>
+  <input type="text" id="address" placeholder="Apna pura address likhen">
+
+  <br><br>
+  <button onclick="orderKaro()">WhatsApp Pe Order Bhejo</button>
+</div>
+
+<script>
+function orderKaro() {
+  var naam = document.getElementById("naam").value;
+  var product = document.getElementById("product").value;
+  var kitni = document.getElementById("kitni").value;
+  var address = document.getElementById("address").value;
+
+  var msg = "Hi S.S COLLECTION! Mera naam " + naam + " hai. Mujhe " + product + " " + kitni + " chahiye. Mera address: " + address;
+  
+  window.open("https://wa.me/923001234567?text=" + msg);
+}
+</script>
+    <div class="about">
+  <h2>Hamare Customers Kya Kehte Hain ⭐⭐⭐⭐⭐</h2>
+  <p>"Lipstick bahut achi thi, packing bhi pyari thi!" - Ayesha, Lahore</p>
+  <p>"Earrings bilkul photo jaisi aayi, delivery fast thi!" - Fatima, Karachi</p>
+</div>
+<!-- Delivery & Payment Section -->
+<div style="background:#fff0f5; padding:20px; text-align:center; border-radius:15px; margin:20px;">
+  <h2>🚚 Delivery & Payment</h2>
+  <p><b>Delivery:</b> Poore Pakistan me 2-3 din me</p>
+  <p><b>Delivery Charges:</b> Rs 200 - Rs 1000 se upar FREE</p>
+  <p><b>Payment:</b> Cash on Delivery / JazzCash</p>
+</div>
+
+<!-- Instagram Button -->
+<div style="text-align:center; margin:20px;">
+  <a href="https://instagram.com/aliya165576" 
+     style="background:#E1306C; color:white; padding:12px 25px; border-radius:25px; text-decoration:none; font-weight:bold;">
+     📸 Instagram Pe Follow Karein
+  </a>
+</div>
+
+<div class="about">
+  <h2>About S.S COLLECTION</h2>
+  <p>Assalam-o-Alaikum! Mera naam Miss Shehroz hai. Ye meri choti si shop hai jahan aapko Beauty Products, Mobile Accessories aur Jewelry achi price me milenge.</p>
+</div>
+
+<p class="footer">© 2026 S.S COLLECTION - Made with Love by Miss Shehroz ❤️</p>
+
+</body>
+</html>
